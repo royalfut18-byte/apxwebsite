@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Geist_Mono, Instrument_Serif, Mona_Sans } from "next/font/google";
 
@@ -156,6 +157,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <ScrollProgress />
           {children}
         </IntroProvider>
+
+        {/* Vercel Web Analytics: counts visitors and page views. No cookies, nothing personal. */}
+        <Analytics />
       </body>
     </html>
   );
